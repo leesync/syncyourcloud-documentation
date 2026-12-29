@@ -1,19 +1,38 @@
-# SyncYourCloud Documentation
+# Sync Your Cloud | Payment architecture tools
 
-Product documentation and live-site verification records for [SyncYourCloud](https://syncyourcloud.io), a platform that helps fintech and payment teams assess AWS infrastructure, payment controls and operational readiness.
+[Sync Your Cloud](https://www.syncyourcloud.io/) helps teams design and review payment systems. Use these guides to compare costs, rehearse incidents and document who can approve a payment.
 
-This repository demonstrates a docs-as-code workflow covering product documentation, procedural testing, technical review and maintenance through GitHub issues and pull requests.
+[Explore the workspace](https://www.syncyourcloud.io/workspace) · [Platform overview](docs/index.md) · [Troubleshooting](docs/how-to/troubleshoot-common-issues.md)
 
-## What this repository contains
+## Choose a tool
 
-- Task-based tutorials for new users.
-- How-to and troubleshooting guidance.
-- Explanations of architecture, authentication and access boundaries.
-- Reference material for payment-infrastructure tools.
-- Dated verification records comparing documented behaviour with the deployed product.
-- Contribution, style and change-management guidance.
+| Question | Guide |
+| --- | --- |
+| What will each successful payment cost as volume grows? | [Architecture Time Machine](docs/tutorials/time-machine.md) |
+| Is a higher automation quote worth it? | [Payment Infrastructure Cost Calculator](docs/tutorials/compare-platform-costs.md) |
+| Who can approve a refund? | [Agentic Payment Readiness](docs/how-to/review-refund-agent.md) |
+| What should the team do if payment status is unclear? | [Payment Failure Playbook](docs/how-to/payment-incident-exercise.md) |
+| How do we explain an approval rule six months later? | [Architecture Decision Records](docs/how-to/record-a-payment-decision.md) |
 
-## Start here
+## Start with the cost of one payment
+
+A fictional team’s cloud bill rises from £8,000 to £12,240 a month. Has the system become more expensive to run per payment?
+
+| Monthly measure | Today | Month 24, modernised |
+| --- | ---: | ---: |
+| Cloud spend | £8,000 | £12,240 |
+| Successful payments | 800,000 | 1,800,000 |
+| Cloud cost per successful payment | 1p | 0.68p |
+
+The bill rises by 53% while the unit cost falls by 32%. Divide cloud spend by successful payments over the same period to see why. The volumes are fictional. The calculation excludes staff time, processor fees and the cost of making the change.
+
+[Reproduce the comparison in the Time Machine](docs/tutorials/time-machine.md)
+
+## Using the examples
+
+Use fictional data. Keep card details, credentials and customer records out of examples, issues and screenshots. Some tools require sign-in or membership. The guides describe source-reviewed behaviour and worked examples. See the [verification matrix](verification/verification-matrix.md) for recorded live tests.
+
+## More documentation
 
 - [Platform overview](docs/index.md)
 - [Complete an Infrastructure Readiness assessment](docs/tutorials/complete-an-infrastructure-readiness-assessment.md)

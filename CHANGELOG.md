@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added five payment architecture guides and a README comparison of monthly cloud spend and cost per successful payment.
+
 ## 0.1.0 - 2026-08-28
 
 - Added the platform overview.
