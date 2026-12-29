@@ -56,6 +56,8 @@ These outputs support analysis and planning. They do not deploy infrastructure, 
 
 ## Next steps
 
+- [Choose a payment tool by the question you need to answer](../README.md#choose-a-tool)
+
 - New user: [Complete an infrastructure readiness assessment](tutorials/complete-an-infrastructure-readiness-assessment.md)
 - Returning user: [Choose and complete the right assessment](how-to/choose-and-complete-a-syncyourcloud-assessment.md)
 - Developer or reviewer: [Read the architecture overview](explanations/architecture-overview.md)
